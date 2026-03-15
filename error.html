@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Error 404 - Página no encontrada</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #1e1e2e;
+            color: #cdd6f4;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .card {
+            background-color: #313244;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+            text-align: center;
+            max-width: 500px;
+        }
+        h1 {
+            color: #f38ba8; /* Color rojo/rosado para indicar error */
+            margin-bottom: 10px;
+        }
+        p {
+            font-size: 1.1em;
+            line-height: 1.5;
+        }
+        .highlight-aws {
+            color: #fab387; 
+            font-weight: bold;
+        }
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: #845ef7; /* Morado Terraform */
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        .btn:hover {
+            background-color: #7048e8;
+        }
+        .footer {
+            margin-top: 30px;
+            font-size: 0.9em;
+            color: #a6adc8;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>¡Uy! Te perdiste en la nube ☁️</h1>
+        <h2>Error 404</h2>
+        <p>Parece que la ruta que intentas buscar no existe en este bucket de <span class="highlight-aws">Amazon S3</span>.</p>
+        <p>Pero no te preocupes, esto demuestra que tu configuración de enrutamiento de errores en Terraform está funcionando correctamente.</p>
+        <a href="/" class="btn">Volver al inicio</a>
+        <div class="footer">
+            Práctica de Terraform - Nivel Básico
+        </div>
+    </div>
+</body>
+</html>
